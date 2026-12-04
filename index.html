@@ -1031,4 +1031,8 @@ function loop(t){acc+=Math.min(t-last,100);last=t;
   else{acc=0;tt++;if(scene==='title'&&titleIntroT<220)titleIntroT++;drawTitle();if(fadeT>0){fadeT++;ctx.fillStyle='rgba(0,0,0,'+Math.min(1,fadeT/20)+')';ctx.fillRect(0,0,W,H);if(fadeT>=22){fadeT=0;TitleCard.start(LEVEL_INFO)}}}
   requestAnimationFrame(loop)}
 requestAnimationFrame(loop);
+</script><script src="./updater.js"></script>
+
+<script>
+  SonicUpdater.checkForUpdates();
 </script></body></html>
