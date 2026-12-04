@@ -7,8 +7,8 @@
  */
 
 const UPDATE_CONFIG = {
-  GITHUB_OWNER: "", // Ex.: "seu-usuario"
-  GITHUB_REPO: "",  // Ex.: "sonic-post-war"
+  GITHUB_OWNER: "Miguelrs052",
+  GITHUB_REPO: "sonic-post-war",
   BRANCH: "main",
   LOCAL_VERSION_FILE: "./version.json"
 };
